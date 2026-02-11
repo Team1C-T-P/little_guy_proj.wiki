@@ -1,0 +1,3 @@
+## Justification for the timeline:
+
+Timeline as of current has week long sprints, initially for the basic pages, then the DB and External Features, then two weeks for the Requirements. While this is quite a bit of work on the face of it, it is separated between 7 people, maybe not equally, but, still separated. The biggest boon is that we get masses of time later on in the semester to concentrate on other modules, while we can just clean up and do tests for SETAP, since we finish the majority of the implementation by end of the reading week (and even then, for some, before that!). Of course for the requirements, it's optimistic at best, however, we can just. Extend the date for them, depending on how complex they turn out to be.
